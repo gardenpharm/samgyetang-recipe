@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼계탕 만들기 - 3. 손질 및 속 채우기</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(-45deg, #3b1d0f, #7a3b12, #a8571b, #c97b2e, #7a3b12);
+    background-size: 400% 400%;
+    animation: gradientShift 18s ease infinite;
+    color: #fff8f0;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .dots { display: flex; gap: 0.5rem; margin-bottom: 1.8rem; }
+  .dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+  .dots span.active { background: #ffd9a0; box-shadow: 0 0 8px #ffd9a0; }
+
+  .card {
+    max-width: 640px;
+    width: 100%;
+    padding: 2.6rem 2.4rem;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 36px rgba(0,0,0,0.35);
+    text-align: left;
+    animation: popIn 0.9s ease-out;
+  }
+  @keyframes popIn { 0% { opacity: 0; transform: translateY(16px); } 100% { opacity: 1; transform: translateY(0); } }
+
+  .step-label {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #ffd9a0;
+    border: 1px solid rgba(255, 217, 160, 0.4);
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+    margin-bottom: 1.2rem;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 1.4rem;
+    text-align: center;
+    background: linear-gradient(90deg, #fff8f0, #ffd9a0, #fff8f0);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+  }
+  @keyframes shine { to { background-position: 300% center; } }
+
+  ol {
+    padding-left: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  ol li {
+    line-height: 1.7;
+    font-size: 1rem;
+    color: rgba(255, 248, 240, 0.92);
+  }
+  ol li b { color: #ffd9a0; }
+
+  .card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 640px;
+    width: 100%;
+    margin-top: 1.8rem;
+  }
+  .nav a {
+    text-decoration: none;
+    color: #fff8f0;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .nav a:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+</style>
+</head>
+<body>
+  <div class="dots">
+    <span></span><span></span><span class="active"></span><span></span><span></span>
+  </div>
+
+  <div class="card">
+    <img src="images/step3.svg" alt="닭 속 채우기 이미지">
+    <span class="step-label" style="display:block; width:fit-content; margin-left:auto; margin-right:auto;">STEP 3 · 손질 및 속 채우기</span>
+    <h1>밑준비하기</h1>
+    <ol>
+      <li><b>찹쌀 불리기</b> — 찹쌀은 물에 30분~1시간 정도 미리 불려 체에 밭쳐둡니다.</li>
+      <li><b>닭 손질</b> — 닭은 꽁지 쪽 기름과 내장을 제거하고 흐르는 물에 깨끗이 씻습니다.</li>
+      <li><b>속 채우기</b> — 불린 찹쌀, 마늘, 대추 일부를 닭 뱃속에 넣고, 벌어지지 않도록 다리를 꼬아 이쑤시개나 실로 고정합니다.</li>
+      <li><b>부재료 준비</b> — 인삼, 남은 대추, 밤, 황기는 씻어서 준비해둡니다.</li>
+    </ol>
+  </div>
+
+  <div class="nav">
+    <a href="samgyetang-2.html">← 이전</a>
+    <a href="samgyetang-4.html">다음: 끓이기 →</a>
+  </div>
+</body>
+</html>

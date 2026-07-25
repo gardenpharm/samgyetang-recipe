@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼계탕 만들기 - 2. 재료 준비</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(-45deg, #3b1d0f, #7a3b12, #a8571b, #c97b2e, #7a3b12);
+    background-size: 400% 400%;
+    animation: gradientShift 18s ease infinite;
+    color: #fff8f0;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .dots { display: flex; gap: 0.5rem; margin-bottom: 1.8rem; }
+  .dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+  .dots span.active { background: #ffd9a0; box-shadow: 0 0 8px #ffd9a0; }
+
+  .card {
+    max-width: 640px;
+    width: 100%;
+    padding: 2.6rem 2.4rem;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 36px rgba(0,0,0,0.35);
+    text-align: center;
+    animation: popIn 0.9s ease-out;
+  }
+  @keyframes popIn { 0% { opacity: 0; transform: translateY(16px); } 100% { opacity: 1; transform: translateY(0); } }
+
+  .step-label {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #ffd9a0;
+    border: 1px solid rgba(255, 217, 160, 0.4);
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+    margin-bottom: 1.2rem;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 1.4rem;
+    background: linear-gradient(90deg, #fff8f0, #ffd9a0, #fff8f0);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+  }
+  @keyframes shine { to { background-position: 300% center; } }
+
+  .ingredients {
+    text-align: left;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem 1.5rem;
+    margin-top: 0.5rem;
+  }
+  .ingredients div {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0.8rem;
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    font-size: 0.95rem;
+  }
+  .ingredients div span:last-child {
+    color: #ffd9a0;
+    font-weight: 600;
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 640px;
+    width: 100%;
+    margin-top: 1.8rem;
+  }
+  .nav a {
+    text-decoration: none;
+    color: #fff8f0;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .nav a:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+</style>
+</head>
+<body>
+  <div class="dots">
+    <span></span><span class="active"></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="card">
+    <img src="images/step2.svg" alt="삼계탕 재료 이미지">
+    <span class="step-label">STEP 2 · 재료 준비</span>
+    <h1>재료 (2인분 기준)</h1>
+    <div class="ingredients">
+      <div><span>영계(백숙용 닭)</span><span>2마리</span></div>
+      <div><span>찹쌀</span><span>1컵</span></div>
+      <div><span>수삼(인삼)</span><span>2뿌리</span></div>
+      <div><span>대추</span><span>6~8개</span></div>
+      <div><span>마늘</span><span>8쪽</span></div>
+      <div><span>밤</span><span>4알</span></div>
+      <div><span>황기(선택)</span><span>1뿌리</span></div>
+      <div><span>물</span><span>2~2.5L</span></div>
+      <div><span>대파</span><span>1대</span></div>
+      <div><span>소금·후추</span><span>약간</span></div>
+    </div>
+  </div>
+
+  <div class="nav">
+    <a href="index.html">← 이전</a>
+    <a href="samgyetang-3.html">다음: 손질하기 →</a>
+  </div>
+</body>
+</html>

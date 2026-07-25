@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼계탕 만들기 - 4. 끓이기</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(-45deg, #3b1d0f, #7a3b12, #a8571b, #c97b2e, #7a3b12);
+    background-size: 400% 400%;
+    animation: gradientShift 18s ease infinite;
+    color: #fff8f0;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .dots { display: flex; gap: 0.5rem; margin-bottom: 1.8rem; }
+  .dots span { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,0.3); }
+  .dots span.active { background: #ffd9a0; box-shadow: 0 0 8px #ffd9a0; }
+
+  .card {
+    max-width: 640px;
+    width: 100%;
+    padding: 2.6rem 2.4rem;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 36px rgba(0,0,0,0.35);
+    text-align: left;
+    animation: popIn 0.9s ease-out;
+  }
+  @keyframes popIn { 0% { opacity: 0; transform: translateY(16px); } 100% { opacity: 1; transform: translateY(0); } }
+
+  .step-label {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 1.2rem;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #ffd9a0;
+    border: 1px solid rgba(255, 217, 160, 0.4);
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+  }
+
+  h1 {
+    font-size: clamp(1.8rem, 6vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 1.4rem;
+    text-align: center;
+    background: linear-gradient(90deg, #fff8f0, #ffd9a0, #fff8f0);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+  }
+  @keyframes shine { to { background-position: 300% center; } }
+
+  ol {
+    padding-left: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  ol li {
+    line-height: 1.7;
+    font-size: 1rem;
+    color: rgba(255, 248, 240, 0.92);
+  }
+  ol li b { color: #ffd9a0; }
+
+  .card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  .tip {
+    margin-top: 1.4rem;
+    padding: 0.9rem 1.1rem;
+    background: rgba(255,255,255,0.06);
+    border-left: 3px solid #ffd9a0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: rgba(255,248,240,0.85);
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 640px;
+    width: 100%;
+    margin-top: 1.8rem;
+  }
+  .nav a {
+    text-decoration: none;
+    color: #fff8f0;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .nav a:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+</style>
+</head>
+<body>
+  <div class="dots">
+    <span></span><span></span><span></span><span class="active"></span><span></span>
+  </div>
+
+  <div class="card">
+    <img src="images/step4.svg" alt="삼계탕 끓이는 이미지">
+    <span class="step-label">STEP 4 · 끓이기</span>
+    <h1>푹 고아내기</h1>
+    <ol>
+      <li><b>물 붓기</b> — 냄비에 속을 채운 닭을 넣고, 닭이 잠길 만큼 물을 부어줍니다.</li>
+      <li><b>부재료 추가</b> — 인삼, 대추, 밤, 황기, 대파를 함께 넣습니다.</li>
+      <li><b>센 불로 끓이기</b> — 센 불에서 끓기 시작하면 거품(불순물)을 걷어냅니다.</li>
+      <li><b>약불로 은근히</b> — 뚜껑을 덮고 중약불로 줄여 40~60분간 푹 끓여, 닭고기와 찹쌀이 부드러워질 때까지 익힙니다.</li>
+      <li><b>간 맞추기</b> — 다 익으면 불을 끄고 소금과 후추로 간을 맞춥니다.</li>
+    </ol>
+    <div class="tip">TIP. 국물이 너무 졸아들면 중간에 뜨거운 물을 조금씩 보충해주세요.</div>
+  </div>
+
+  <div class="nav">
+    <a href="samgyetang-3.html">← 이전</a>
+    <a href="samgyetang-5.html">다음: 완성하기 →</a>
+  </div>
+</body>
+</html>

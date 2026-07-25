@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삼계탕 만들기 - 1. 소개</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(-45deg, #3b1d0f, #7a3b12, #a8571b, #c97b2e, #7a3b12);
+    background-size: 400% 400%;
+    animation: gradientShift 18s ease infinite;
+    color: #fff8f0;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .dots {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.8rem;
+  }
+  .dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.3);
+  }
+  .dots span.active {
+    background: #ffd9a0;
+    box-shadow: 0 0 8px #ffd9a0;
+  }
+
+  .card {
+    max-width: 640px;
+    width: 100%;
+    padding: 2.6rem 2.4rem;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 36px rgba(0,0,0,0.35);
+    text-align: center;
+    animation: popIn 0.9s ease-out;
+  }
+
+  @keyframes popIn {
+    0% { opacity: 0; transform: translateY(16px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  .step-label {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: #ffd9a0;
+    border: 1px solid rgba(255, 217, 160, 0.4);
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+    margin-bottom: 1.2rem;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    font-weight: 800;
+    margin-bottom: 1.2rem;
+    background: linear-gradient(90deg, #fff8f0, #ffd9a0, #fff8f0);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 6s linear infinite;
+  }
+  @keyframes shine { to { background-position: 300% center; } }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255, 248, 240, 0.9);
+    margin-bottom: 1rem;
+  }
+
+  .info-row {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1.6rem 0 0.6rem;
+    flex-wrap: wrap;
+  }
+  .info-item {
+    font-size: 0.9rem;
+    color: rgba(255,248,240,0.85);
+  }
+  .info-item b {
+    display: block;
+    font-size: 1.3rem;
+    color: #ffd9a0;
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 14px;
+    margin-bottom: 1.4rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 640px;
+    width: 100%;
+    margin-top: 1.8rem;
+  }
+  .nav a {
+    text-decoration: none;
+    color: #fff8f0;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .nav a:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+  .nav .spacer { visibility: hidden; }
+</style>
+</head>
+<body>
+  <div class="dots">
+    <span class="active"></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="card">
+    <img src="images/step1.svg" alt="삼계탕 완성 이미지">
+    <span class="step-label">STEP 1 · 소개</span>
+    <h1>삼계탕 만들기</h1>
+    <p>
+      삼계탕은 영계에 찹쌀, 인삼, 대추, 마늘 등을 채워 넣고 푹 고아낸
+      한국의 대표 보양식입니다. 담백한 국물과 부드러운 닭고기가 어우러져
+      더운 여름철 몸보신 음식으로 특히 사랑받습니다.
+    </p>
+    <div class="info-row">
+      <div class="info-item"><b>60~90분</b>조리 시간</div>
+      <div class="info-item"><b>2인분</b>기준 분량</div>
+      <div class="info-item"><b>보통</b>난이도</div>
+    </div>
+  </div>
+
+  <div class="nav">
+    <span class="spacer">이전</span>
+    <a href="samgyetang-2.html">다음: 재료 준비 →</a>
+  </div>
+</body>
+</html>
